@@ -72,6 +72,12 @@ body.web #dt{line-height:1.7!important}#swb{display:none}body.sc #swb{display:bl
 body.web:not(.sc) #swb{display:block;position:absolute;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
 @media(max-width:700px){body.web.sc #dock{inset-inline:10px!important;bottom:76px!important;border-radius:12px!important;border-inline:1px solid #ffffff1c!important;grid-template-columns:minmax(0,1fr) auto!important;padding:8px 10px!important}body.web.sc #dinf{grid-column:1;grid-row:2;text-align:start}body.web.sc #dctl{grid-column:2;grid-row:2;display:flex!important;align-self:center}body.web.sc #dt{white-space:nowrap!important;font-size:1.0625rem}
 body.web.sc:has(#dock:not([hidden])) .scene{height:calc(100vh - 235px)!important}body.web.sc:has(#dock:not([hidden])) main{padding-bottom:110px}}
+
+/* الشبابيك والرسومات مش كلام: ما تتحددش، وما توقفش السكرول */
+button,.btn,nav,.win,.wins,.cov,svg,.hero,#dock,#gate,#yrs,.keys,#rec{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+a,button,.win,.cov{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.win svg,.win .pane,.win i,.church,.hero>svg{pointer-events:none}
+#swb iframe{pointer-events:none}
 </style>
 </head>
 <body>
